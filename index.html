@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA Pro — Premium Wireless Headphones</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <span class="loader-brand">AURA Pro</span>
+      <div class="loader-track">
+        <div id="loader-bar"></div>
+      </div>
+      <span id="loader-percent">0%</span>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header id="site-header">
+    <nav class="nav-inner">
+      <a href="#" class="nav-logo">AURA<span class="logo-accent">Pro</span></a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#specs">Specs</a></li>
+        <li><a href="#sound">Sound</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+      </ul>
+      <a href="#buy" class="nav-cta">Pre-Order — $349</a>
+      <button class="nav-mobile-toggle" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero">
+    <div class="hero-content">
+      <span class="hero-label">Engineered for Sound</span>
+      <h1 class="hero-heading">
+        <span class="word">Immersive</span>
+        <span class="word">Audio</span>
+        <span class="word accent">Redefined.</span>
+      </h1>
+      <p class="hero-tagline">50mm planar magnetic drivers. Adaptive noise cancellation.<br>40 hours of uninterrupted listening. This is AURA Pro.</p>
+      <div class="hero-actions">
+        <a href="#buy" class="btn btn-primary">Pre-Order Now</a>
+        <a href="#features" class="btn btn-ghost">Explore Features</a>
+      </div>
+      <div class="scroll-indicator">
+        <span class="scroll-text">Scroll to explore</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three.js Canvas Container -->
+  <div id="canvas-container"></div>
+  <div id="canvas-vignette"></div>
+
+  <!-- Scroll Spacer (drives the frame animation) -->
+  <div id="scroll-spacer">
+
+    <!-- Overlay Content Sections — positioned over the canvas -->
+
+    <!-- Feature 1: Sound -->
+    <section class="scroll-section align-left" data-animation="slide-left" id="features">
+      <div class="section-inner">
+        <span class="section-label">001 / Sound</span>
+        <h2 class="section-heading">Sound That<br>Moves You.</h2>
+        <p class="section-body">Custom 50mm planar magnetic drivers deliver frequency response from 4Hz to 40kHz — capturing every whisper of a vinyl crackle and every slam of a bass drop with equal precision. This isn't headphone audio. This is presence.</p>
+      </div>
+    </section>
+
+    <!-- Feature 2: Noise Cancellation -->
+    <section class="scroll-section align-right" data-animation="slide-right">
+      <div class="section-inner">
+        <span class="section-label">002 / Silence</span>
+        <h2 class="section-heading">Your World.<br>Your Rules.</h2>
+        <p class="section-body">Six-microphone adaptive ANC continuously maps your environment 500 times per second, eliminating up to 45dB of ambient noise. From open-plan offices to rush-hour commutes — silence is now a choice, not a luxury.</p>
+      </div>
+    </section>
+
+    <!-- Feature 3: Design -->
+    <section class="scroll-section align-left" data-animation="fade-up">
+      <div class="section-inner">
+        <span class="section-label">003 / Design</span>
+        <h2 class="section-heading">Crafted to<br>Disappear.</h2>
+        <p class="section-body">Aerospace-grade aluminum yokes. Memory foam ear cushions wrapped in protein leather. At 264g, AURA Pro is engineered to vanish the moment you put them on — so all that remains is the music.</p>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="scroll-section section-stats" data-animation="stagger-up" id="specs">
+      <div class="stats-overlay"></div>
+      <div class="stats-content">
+        <span class="section-label light">004 / By the Numbers</span>
+        <h2 class="section-heading light">Performance<br>Without Compromise.</h2>
+        <div class="stats-grid">
+          <div class="stat">
+            <span class="stat-number" data-value="40">0</span>
+            <span class="stat-suffix">hrs</span>
+            <span class="stat-label">Battery life with ANC</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-value="45">0</span>
+            <span class="stat-suffix">dB</span>
+            <span class="stat-label">Noise cancellation</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-value="50">0</span>
+            <span class="stat-suffix">mm</span>
+            <span class="stat-label">Planar magnetic drivers</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-value="264">0</span>
+            <span class="stat-suffix">g</span>
+            <span class="stat-label">Featherweight build</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature 4: Connectivity -->
+    <section class="scroll-section align-right" data-animation="slide-right" id="sound">
+      <div class="section-inner">
+        <span class="section-label">005 / Connectivity</span>
+        <h2 class="section-heading">Seamless<br>Everywhere.</h2>
+        <p class="section-body">Bluetooth 5.3 with multipoint connects to two devices simultaneously. LDAC and aptX Lossless codecs deliver 24-bit/96kHz hi-res audio wirelessly. Switch between your laptop and phone without missing a beat.</p>
+      </div>
+    </section>
+
+    <!-- Feature 5: Smart Features -->
+    <section class="scroll-section align-left" data-animation="clip-reveal">
+      <div class="section-inner">
+        <span class="section-label">006 / Intelligence</span>
+        <h2 class="section-heading">Listens to<br>How You Listen.</h2>
+        <p class="section-body">On-ear detection pauses playback when you lift a cup. Spatial audio with head tracking places sound in 3D space. Personalized EQ adapts to your ear canal geometry in under 60 seconds. AURA Pro learns you.</p>
+      </div>
+    </section>
+
+  </div>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="reviews-section">
+    <div class="reviews-inner">
+      <span class="section-label">What People Are Saying</span>
+      <div class="reviews-grid">
+        <blockquote class="review" data-animation="fade-up">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"I've tested every flagship headphone this year. AURA Pro is the only one that made me forget I was wearing headphones at all."</p>
+          <cite class="review-author">
+            <strong>James Chen</strong>
+            <span>Audio Editor, The Verge</span>
+          </cite>
+        </blockquote>
+        <blockquote class="review" data-animation="fade-up">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"The noise cancellation is genuinely startling. I wore these on a transatlantic flight and arrived feeling like I'd been in a library."</p>
+          <cite class="review-author">
+            <strong>Sarah Okafor</strong>
+            <span>Frequent Traveler & Podcaster</span>
+          </cite>
+        </blockquote>
+        <blockquote class="review" data-animation="fade-up">
+          <div class="review-stars">★★★★★</div>
+          <p class="review-text">"As a mixing engineer, I need accurate reproduction. AURA Pro's planar drivers are flat, wide, and shockingly honest. Studio-grade on the go."</p>
+          <cite class="review-author">
+            <strong>Marcus Reed</strong>
+            <span>Grammy-Nominated Mix Engineer</span>
+          </cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Specs Table -->
+  <section id="specs-table" class="specs-section">
+    <div class="specs-inner">
+      <span class="section-label">Technical Specifications</span>
+      <h2 class="section-heading">Under the Hood.</h2>
+      <div class="specs-grid">
+        <div class="spec-row">
+          <span class="spec-name">Drivers</span>
+          <span class="spec-value">50mm Planar Magnetic</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Frequency Response</span>
+          <span class="spec-value">4Hz – 40kHz</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Impedance</span>
+          <span class="spec-value">32Ω</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Sensitivity</span>
+          <span class="spec-value">108dB/mW</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">ANC Depth</span>
+          <span class="spec-value">Up to 45dB reduction</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Microphones</span>
+          <span class="spec-value">6x adaptive array + 2x voice</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Bluetooth</span>
+          <span class="spec-value">5.3 with Multipoint</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Codecs</span>
+          <span class="spec-value">LDAC, aptX Lossless, AAC, SBC</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Battery</span>
+          <span class="spec-value">40hrs (ANC on) / 60hrs (ANC off)</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Charge Time</span>
+          <span class="spec-value">90 min full / 10 min = 5hrs</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Weight</span>
+          <span class="spec-value">264g</span>
+        </div>
+        <div class="spec-row">
+          <span class="spec-name">Materials</span>
+          <span class="spec-value">Aluminum, protein leather, memory foam</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Buy Section -->
+  <section id="buy" class="cta-section">
+    <div class="cta-inner">
+      <span class="section-label">Available March 2026</span>
+      <h2 class="cta-heading">Ready to<br>Hear Everything?</h2>
+      <p class="cta-body">Pre-order AURA Pro today. Free shipping worldwide.<br>30-day risk-free trial. 2-year warranty included.</p>
+      <div class="cta-price">
+        <span class="price-amount">$349</span>
+        <span class="price-note">or $58.17/mo for 6 months at 0% APR</span>
+      </div>
+      <div class="cta-actions">
+        <a href="#" class="btn btn-primary btn-large">Pre-Order AURA Pro</a>
+        <a href="#" class="btn btn-ghost">Compare Models</a>
+      </div>
+      <div class="cta-trust">
+        <span>Free Shipping</span>
+        <span class="trust-dot"></span>
+        <span>30-Day Returns</span>
+        <span class="trust-dot"></span>
+        <span>2-Year Warranty</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">AURA<span class="logo-accent">Pro</span></a>
+        <p class="footer-tagline">Engineered for sound. Designed for life.</p>
+      </div>
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#specs-table">Specifications</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#buy">Pre-Order</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="#">User Guide</a></li>
+            <li><a href="#">Warranty</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 AURA Audio Inc. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
